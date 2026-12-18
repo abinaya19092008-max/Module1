@@ -14,5 +14,6 @@ To write a Python program to check whether the given number is **even** or **odd
 ## 🧾 Program
 
 ## Output
+<img width="1297" height="501" alt="image" src="https://github.com/user-attachments/assets/57baf970-0945-4bee-a0b6-91875ffdddb4" />
 
 ## Result
